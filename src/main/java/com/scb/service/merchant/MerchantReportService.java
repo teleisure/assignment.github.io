@@ -35,7 +35,7 @@ public class MerchantReportService {
                 .doOnError(error -> logger.error("MERCHANT REPORT DOWNLOAD|ERROR|{}", error.getMessage(), error));
     }
     
-    private Mono<ReportDetail> findMerchantRequestReportDetail(String reportType, String requestId, String requestedBy) {
+    public Mono<ReportDetail> findMerchantRequestReportDetail(String reportType, String requestId, String requestedBy) {
         // Mock implementation - replace with actual database query
         ReportDetail reportDetail = new ReportDetail();
         reportDetail.setFileName("outbound/report/6115ebf017fa47f493a5a90aec97b45b/DailyTransaction_20250513_20250813.csv");
